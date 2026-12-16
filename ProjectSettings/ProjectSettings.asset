@@ -1,0 +1,12 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 27
+  productGUID: 2b45af8c7c3942c9a8f3d9bce2c4e551
+  companyName: DefaultCompany
+  productName: KirbyTamagotchi
+  activeInputHandler: 0
+  defaultScreenWidth: 1280
+  defaultScreenHeight: 900
